@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Titanic",
+        "director": "James Cameroon",
+        "year": "2014",
+        "genre": "Drama"
+    },
+    {
+        "title": "Intersteller",
+        "director": "Chirstopher Nolan",
+        "year": "1997",
+        "genre": "Sci-fi"
+    },
+    {
+        "title": "Oppenhimer",
+        "director": "Christopher Nolan",
+        "year": "2023",
+        "genre": "Drama"
+    }
+]
